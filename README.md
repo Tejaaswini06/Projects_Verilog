@@ -51,8 +51,3 @@ The system is based on a **Mealy model**, where the output depends on both the *
 - Implementing sequential logic in Verilog HDL.
 - Simulating and analyzing outputs using waveform viewers.
 - Understanding change return logic in vending systems.
-
-
-
-## License
-This project is open-source and free to use for educational and learning p
